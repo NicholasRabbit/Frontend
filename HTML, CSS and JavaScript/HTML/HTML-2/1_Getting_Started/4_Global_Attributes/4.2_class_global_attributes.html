@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>global attributes</title>
+    <style type="text/css">
+        .class2 {
+            background-color: grey;
+            color: white;
+            padding: 5px;
+            margin: 2px;
+        }
+
+        .class1 {
+            font-size: x-large;
+        }
+    </style>
+</head>
+
+<body>
+    <!--The class can be assigned multiple values, which are seperated by spaces. 
+    As a result, an element has many class names. 
+    -->
+    <a class="class1 class2" href="http://apress.com">Apress Web</a>
+    <p/>
+    <a class="class2 otherclass" href="http://w3c.org">W3C</a>
+
+    <script type="text/javascript">
+        var elems = document.getElementsByClassName("otherclass");
+        for (i = 0; i < elems.length; i++) {
+            var x = elems[i];
+            x.style.border = "thin solid black";
+            x.style.backgroundColor = "White";
+            x.style.color = "black";
+        }
+        
+    </script>
+
+
+
+</body>
+
+</html>
